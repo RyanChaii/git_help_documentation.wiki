@@ -2,6 +2,9 @@
 
 ***
 
+> git clear
+
+Clear the git command prompt
 
 > git help glossary
 
