@@ -6,6 +6,10 @@
 
 Clear the git command prompt
 
+> pwd
+
+Check current directory in the git
+
 > git help glossary
 
 Open up the manual page of git. Contain most git commands and its documentation
