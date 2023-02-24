@@ -31,3 +31,7 @@ Add user email into Git
 > vi ~/.gitconfig
 
 Open up the file that shows all configured user
+
+> :q
+
+Hit enter to use this command to quit the open file
