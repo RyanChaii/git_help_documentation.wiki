@@ -1,4 +1,4 @@
-### Welcome to git documentation
+## Welcome to git documentation
 
 ***
 
@@ -13,3 +13,21 @@ Open up the manual page of git. Contain most git commands and its documentation
 > git help "insert command"
 
 Open up the git documentation of the specific command
+
+### Setting up author / user for Git
+
+> git config --global --list
+
+Check for any existing user for the git
+
+> git config --global user.name "insert name"
+
+Add user username into Git
+
+> git config --global user.email "insert email"
+
+Add user email into Git
+
+> vi ~/.gitconfig
+
+Open up the file that shows all configured user
