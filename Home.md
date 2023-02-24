@@ -56,8 +56,20 @@ Navigate into the repo folder
 
 > ls -l
 
-Show total number of artefact
+Show all directory & files 
 
 > git init
 
 Initialized empty git repo
+
+> ls -al
+
+Show all directory & files including hidden
+
+> echo "insert text you want" >> "insert file name" .txt
+
+Create a example of text file with text inside
+
+> cat "insert file name"
+
+Output the content of the file
