@@ -73,3 +73,19 @@ Create a example of text file with text inside
 > cat "insert file name"
 
 Output the content of the file
+
+> cp "insert file path with file" .
+
+Copy specific file into the git
+
+> unzip "insert file path with file"
+
+Unzip the file
+
+> rm "insert file path with file"
+
+Remove the file
+
+> mv "insert folder path" "insert desire folder name"
+
+Renaming of folder
