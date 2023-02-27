@@ -109,3 +109,11 @@ Add all changes to be committed
 > git rm --cached "file name"
 
 Remove added files that you don't want to commit
+
+> git restore --staged "file name"
+
+Unstage a tracked file
+
+> git commit -m "Add you commit message"
+
+Commit the file & add a message
