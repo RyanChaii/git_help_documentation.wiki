@@ -42,6 +42,10 @@ Open up the file that shows all configured user
 
 Hit enter to use this command to quit the open file
 
+> :wq
+
+Hit enter to use this command to quit & save the open file
+
 ***
 
 ### Creating repo using command line & from scratch
