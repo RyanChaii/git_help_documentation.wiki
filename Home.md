@@ -10,6 +10,10 @@ Clear the git command prompt
 
 View pass history of commmit
 
+> git log --oneline
+
+View pass history of commmit, simplified
+
 > pwd
 
 Check current directory in the git
