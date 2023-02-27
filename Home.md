@@ -134,6 +134,8 @@ Unstage a tracked file
 
 Commit the file & add a message
 
+***
+
 ### Git branching
 
 > git branch "insert branch name"
