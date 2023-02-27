@@ -133,3 +133,9 @@ Unstage a tracked file
 > git commit -m "Add you commit message"
 
 Commit the file & add a message
+
+### Git branching
+
+> git branch "insert branch name"
+
+Create a branch from master
