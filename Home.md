@@ -106,6 +106,10 @@ Renaming of folder
 
 Check for file status and what to be added for commit
 
+> git status -s
+
+Check for file status and what to be added for commit, short form
+
 > git add "insert file" or . (for all files)
 
 Add all changes to be committed
