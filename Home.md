@@ -93,3 +93,19 @@ Remove the file
 > mv "insert folder path" "insert desire folder name"
 
 Renaming of folder
+
+***
+
+### Committing changes in Git
+
+> git status
+
+Check for file status and what to be added for commit
+
+> git add "insert file" or . (for all files)
+
+Add all changes to be committed
+
+> git rm --cached "file name"
+
+Remove added files that you don't want to commit
