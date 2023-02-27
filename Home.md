@@ -6,6 +6,10 @@
 
 Clear the git command prompt
 
+> git log
+
+View pass history of commmit
+
 > pwd
 
 Check current directory in the git
