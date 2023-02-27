@@ -10,6 +10,10 @@ Clear the git command prompt
 
 View pass history of commmit
 
+> git log "from commit id".."to commit id"
+
+View pass history of commmit, from a commit to another  e.g. git log d110129..74d91c5
+
 > git log --oneline
 
 View pass history of commmit, simplified
