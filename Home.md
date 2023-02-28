@@ -141,3 +141,7 @@ Commit the file & add a message
 > git branch "insert branch name"
 
 Create a branch from master
+
+> git checkout "insert branch name"
+
+Switch to another branch
