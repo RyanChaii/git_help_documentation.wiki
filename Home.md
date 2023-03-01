@@ -1,4 +1,4 @@
-## Welcome to git documentation
+# Welcome to git documentation
 
 ***
 
@@ -32,7 +32,7 @@ Open up the git documentation of the specific command
 
 ***
 
-### Setting up author / user for Git
+## Setting up author / user for Git
 
 > git config --global --list
 
@@ -60,7 +60,7 @@ Hit enter to use this command to quit & save the open file
 
 ***
 
-### Creating repo using command line & from scratch
+## Creating repo using command line & from scratch
 
 > mkdir "insert repo name"
 
@@ -108,7 +108,7 @@ Renaming of folder
 
 ***
 
-### Committing changes in Git
+## Committing changes in Git
 
 > git status
 
@@ -140,7 +140,7 @@ Commit the file & add a message, skipping the add part command (this command inc
 
 ***
 
-### Git branching
+## Git branching
 
 > git branch "insert branch name"
 
