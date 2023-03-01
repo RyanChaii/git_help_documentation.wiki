@@ -134,6 +134,10 @@ Unstage a tracked file
 
 Commit the file & add a message
 
+> git commit -am "insert comment" 
+
+Commit the file & add a message, skipping the add part command (this command include add). Take note, new file have to go through git add & git commit before using this command.
+
 ***
 
 ### Git branching
