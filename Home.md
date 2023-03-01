@@ -149,3 +149,7 @@ Create a branch from master
 > git checkout "insert branch name"
 
 Switch to another branch
+
+> git checkout "insert commit id (get it by using git log --oneline)"
+
+Open a read only commit of the selected
