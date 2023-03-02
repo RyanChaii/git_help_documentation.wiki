@@ -152,4 +152,16 @@ Switch to another branch
 
 > git checkout "insert commit id (get it by using git log --oneline)"
 
-Open a read only commit of the selected
+Open a read only commit of the selected, any changes will not be saved
+
+> git checkout master
+
+Returning to back to the master branch
+
+> git checkout "insert commit id" "insert file name"
+
+Revert the file to previous state and push it to the main branch (be careful)
+
+> git checkout HEAD "insert file name"
+
+Based on the following command above, if decided not to proceed with the file from previous commit
