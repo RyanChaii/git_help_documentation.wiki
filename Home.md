@@ -165,3 +165,7 @@ Revert the file to previous state and push it to the main branch (be careful)
 > git checkout HEAD "insert file name"
 
 Based on the following command above, if decided not to proceed with the file from previous commit
+
+> git revert HEAD
+
+Undo previous commit. 
