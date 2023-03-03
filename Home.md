@@ -201,3 +201,7 @@ Remove untracked file by force but only on the specify directory. Force is usual
 > git clean -df
 
 Remove untracked file and directory by force. Force is usually set to true by default. It will not remove untrack file / directory specify by git ignore.
+
+> git clean -xf
+
+Remove untracked file and files that git usually ignore as mentioned by git ignore file. Force is usually set to true by default.
