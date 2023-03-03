@@ -168,4 +168,12 @@ Based on the following command above, if decided not to proceed with the file fr
 
 > git revert HEAD
 
-Undo previous commit. 
+Undo previous commit. (safe way to retrieve previous copy)
+
+> git reset "insert file name" (optional to insert file name)
+
+Undo changes in the staging area & working directory. Can be dangerous. Should only be used to undo local changes.
+
+> git reset --hard
+
+Undo changes in the staging area & working directory and revert back to the previous working commit.
