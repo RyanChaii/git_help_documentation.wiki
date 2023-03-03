@@ -181,3 +181,23 @@ Undo changes in the staging area & working directory and revert back to the prev
 > git reset "insert commit id"
 
 Undo changes in the staging area & working directory and revert back to the previous selected commit id.
+
+> git clean
+
+Removing untrack file. Usually use together with git reset, move back to the exact state of the previous commit.
+
+> git clean -n
+
+Show which file will be remove without actually removing it.
+
+> git clean -f
+
+Remove untracked file by force. Force is usually set to true by default. It will not remove untrack file specify by git ignore.
+
+> git clean -f "insert directory"
+
+Remove untracked file by force but only on the specify directory. Force is usually set to true by default. It will not remove untrack file specify by git ignore.
+
+> git clean -df
+
+Remove untracked file and directory by force. Force is usually set to true by default. It will not remove untrack file / directory specify by git ignore.
