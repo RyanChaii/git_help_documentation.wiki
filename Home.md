@@ -176,4 +176,8 @@ Undo changes in the staging area & working directory. Can be dangerous. Should o
 
 > git reset --hard
 
-Undo changes in the staging area & working directory and revert back to the previous working commit.
+Undo changes in the staging area & working directory and revert back to the previous working commit. Removing all changes.
+
+> git reset "insert commit id"
+
+Undo changes in the staging area & working directory and revert back to the previous selected commit id.
