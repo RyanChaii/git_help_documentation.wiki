@@ -221,3 +221,7 @@ Fetch commits from master branch and merges master into the branch you currently
 > git push
 
 Dev push his local changes or commits into remote repository
+
+> git push origin master
+
+Dev push his local changes or commits into remote repository. origin = remote repository, master = local repository
