@@ -209,3 +209,15 @@ Remove untracked file and files that git usually ignore as mentioned by git igno
 ***
 
 ## Pulling & Pushing into git
+
+> git pull
+
+Allows dev to sync with remote repository. Head points at current branch
+
+> git pull origin master
+
+Fetch commits from master branch and merges master into the branch you currently have checked out
+
+> git push
+
+Dev push his local changes or commits into remote repository
