@@ -230,11 +230,11 @@ Dev push his local changes or commits into remote repository. origin = remote re
 
 > git remote add origin https://github.com/RyanChaii/git-example.git
 
-Add remote repository namely origin
+Add remote repository namely origin (main / master changes depends on if you wan master or main as the default branch)
 
 > git branch -M main
 
-Create a branch name main. -M = move (in short, this command change master to main as the default branch)
+Create a branch name main. -M = move (in short, this command change master to main as the default branch. This command is not require if you want default as master branch)
 
 > git push -u origin main
 
