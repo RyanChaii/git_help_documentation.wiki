@@ -234,7 +234,7 @@ Add remote repository namely origin
 
 > git branch -M main
 
-Create a branch name main. -M = move
+Create a branch name main. -M = move (in short, this command change master to main as the default branch)
 
 > git push -u origin main
 
