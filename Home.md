@@ -225,3 +225,17 @@ Dev push his local changes or commits into remote repository
 > git push origin master
 
 Dev push his local changes or commits into remote repository. origin = remote repository, master = local repository
+
+**In the event that local repository is already created and the steps to do when you create remote repository. Mainly is how to sync both repository as main branch.**
+
+> git remote add origin https://github.com/RyanChaii/git-example.git
+
+Add remote repository namely origin
+
+> git branch -M main
+
+Create a branch name main. -M = move
+
+> git push -u origin main
+
+-u command is usually used on the first time, to sync for both local & remote repository. This command is used to set main as the main branch.
