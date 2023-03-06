@@ -205,3 +205,7 @@ Remove untracked file and directory by force. Force is usually set to true by de
 > git clean -xf
 
 Remove untracked file and files that git usually ignore as mentioned by git ignore file. Force is usually set to true by default.
+
+***
+
+## Pulling & Pushing into git
