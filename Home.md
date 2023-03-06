@@ -76,7 +76,7 @@ Show all directory & files
 
 > git init
 
-Initialized empty git repo
+Initialized empty git repo, e.g. after creating a folder at the desired navigation, use this command to create a repo
 
 > ls -al
 
