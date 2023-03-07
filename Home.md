@@ -267,3 +267,11 @@ Go to GitHub setting, create new SSH key & paste the copied key in (step 2 end)
 > ssh -T -p 443 git@github.com
 
 For connecting to GitHub
+
+> git remote -v
+
+Check if GitHub is connected through https or SSH
+
+> git remote set-url origin git@github.com:"git hub name"/"repo name".git
+
+Switch connection from https to SSH
