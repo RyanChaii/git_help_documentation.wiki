@@ -262,5 +262,8 @@ Add SSH key to the SSH agent (this is private key)
 
 Copy public key into the clipboard. (step 1)
 
-Go to GitHub setting, create new SSH key & paste the copied key in (step 2)
+Go to GitHub setting, create new SSH key & paste the copied key in (step 2 end)
 
+> ssh -T -p 443 git@github.com
+
+For connecting to GitHub
