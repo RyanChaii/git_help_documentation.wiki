@@ -275,3 +275,7 @@ Check if GitHub is connected through https or SSH
 > git remote set-url origin git@github.com:"git hub name"/"repo name".git
 
 Switch connection from https to SSH
+
+> git remote set-url origin "insert https url of your repo"
+
+Switch connection from SSH to https
