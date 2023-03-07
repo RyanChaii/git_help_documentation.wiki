@@ -279,3 +279,7 @@ Switch connection from https to SSH
 > git remote set-url origin "insert https url of your repo"
 
 Switch connection from SSH to https
+
+> ssh-keygen -p
+
+Enter / change password for the SSh
