@@ -246,4 +246,21 @@ Create a branch name main. -M = move (in short, this command change master to ma
 
 > ssh-keygen -t rsa -b 4096 -C "key pair generation demo"
 
-Generate SSH key for GitHub. -t = types (dsa / rsa) -b = bits (default is 2048) -C = comments
+Generate SSH key for GitHub. -t = types (DSA/ RSA) -b = bits (default is 2048) -C = comments
+
+> eval "$(ssh-agent -s)"
+
+Enable SSH agent, start the SSH agent in the background
+
+> ssh-add ~/.ssh/id_rsa
+
+Add SSH key to the SSH agent (this is private key)
+
+**Associate SSH key with GitHub account (copy public key to the repo)**
+
+> clip < ~/.ssh/id_rsa.pub
+
+Copy public key into the clipboard. (step 1)
+
+Go to GitHub setting, create new SSH key & paste the copied key in (step 2)
+
