@@ -239,3 +239,11 @@ Create a branch name main. -M = move (in short, this command change master to ma
 > git push -u origin main
 
 -u command is usually used on the first time, to sync for both local & remote repository. This command is used to set main as the main branch.
+
+***
+
+## GitHub via SSH
+
+> ssh-keygen -t rsa -b 4096 -C "key pair generation demo"
+
+Generate SSH key for GitHub. -t = types (dsa / rsa) -b = bits (default is 2048) -C = comments
