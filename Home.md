@@ -283,3 +283,10 @@ Switch connection from SSH to https
 > ssh-keygen -p
 
 Enter / change password for the SSh
+
+***
+
+## Installing & using another text editor subline text 3
+
+
+
