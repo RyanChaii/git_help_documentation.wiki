@@ -300,3 +300,5 @@ Enter / change password for the SSh
 
 > git config --global core.editor "'c:/program files/sublime text/subl.exe' -w"
 
+6. With the newly set default editor, you no longer need to use -m when providing a git message
+
