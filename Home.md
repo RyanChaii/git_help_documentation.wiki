@@ -286,7 +286,13 @@ Enter / change password for the SSh
 
 ***
 
-## Installing & using another text editor subline text 3
+## Installing & using another text editor subline text
 
+1. Subline text is a powerful code editor
 
+2. Install by visiting https://www.sublimetext.com/ & download it
+
+3. Add programfile/sublime into the system environment
+
+4. Open subline text in git by typing subl
 
