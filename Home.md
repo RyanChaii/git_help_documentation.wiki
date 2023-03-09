@@ -296,3 +296,7 @@ Enter / change password for the SSh
 
 4. Open subline text in git by typing subl
 
+5. Configure github to set sublime text as the default
+
+> git config --global core.editor "'c:/program files/sublime text/subl.exe' -w"
+
