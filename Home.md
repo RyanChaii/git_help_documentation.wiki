@@ -308,4 +308,4 @@ Enter / change password for the SSh
 
 > git diff
 
-Will display the differences of edited file in the staging area. Or after it is added
+Will display the differences of edited file in the staging area. Or after it is added to the commit area.
