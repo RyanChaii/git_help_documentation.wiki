@@ -286,7 +286,7 @@ Enter / change password for the SSh
 
 ***
 
-## Installing & using another text editor subline text
+## Installing & using another text editor (subline text / can be use with notepad++ too)
 
 1. Subline text is a powerful code editor
 
@@ -302,3 +302,10 @@ Enter / change password for the SSh
 
 6. With the newly set default editor, you no longer need to use -m when providing a git message
 
+***
+
+## Diff & Merge tool for Git repository
+
+> git diff
+
+Will display the differences of edited file in the staging area. Or after it is added
