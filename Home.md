@@ -309,3 +309,22 @@ Enter / change password for the SSh
 > git diff
 
 Will display the differences of edited file in the staging area. Or after it is added to the commit area.
+
+(Usually, tools such as visual studio code are able to display the diff)
+URL: https://www.perforce.com/products/helix-core-apps/merge-diff-tool-p4merge
+
+> git config --global diff.tool p4merge
+
+Change default diff tool for the merge.
+
+> git config --global difftool.p4merge.path "C:/Program Files/Perforce/p4merge.exe"
+
+Provide the directory for the configuration
+
+> git config --global difftool.prompt false
+
+Switch off prompting of confirmation each time diff tool is launch
+
+> git config --global merge.tool p4merge
+> git config --global mergetool.p4merge.path "C:/Program Files/Perforce/p4merge.exe"
+> git config --global mergetool.prompt false
