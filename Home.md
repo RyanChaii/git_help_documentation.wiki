@@ -330,3 +330,7 @@ Switch off prompting of confirmation each time diff tool is launch
 > git config --global mergetool.p4merge.path "C:/Program Files/Perforce/p4merge.exe"
 
 > git config --global mergetool.prompt false
+
+> git config --global --list
+
+Show that the merge and diff tool are properly configured
