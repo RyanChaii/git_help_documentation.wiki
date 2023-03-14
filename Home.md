@@ -10,6 +10,10 @@ Clear the git command prompt
 
 View pass history of commmit
 
+> git log --oneline --decorate --graph --all
+
+Oneline, display short & concise log info. Decorate, shows the branch name if possible. Graph, show how is each branch created. All, display all logs even from other branch.
+
 > git log "from commit id".."to commit id"
 
 View pass history of commmit, from a commit to another  e.g. git log d110129..74d91c5
