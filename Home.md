@@ -354,3 +354,20 @@ Switch off prompting of confirmation each time diff tool is launch
 > git config --global --list
 
 Show that the merge and diff tool are properly configured
+
+
+***
+
+## Showing and Removing Git Remote
+
+> git remote show origin
+
+Display the url of the remote repository and show the tracking branch information.
+
+> git remote remove origin
+
+Remove the remote repository
+
+> git remote add "insert new repo e.g. neworigin"  "insert url"
+
+Add new remote repository name and insert URL
