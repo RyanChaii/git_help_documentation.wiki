@@ -22,6 +22,22 @@ View pass history of commmit, from a commit to another  e.g. git log d110129..74
 
 View pass history of commmit, simplified
 
+> git log --stat
+
+Show which file were edited and how many lines were added or removed. Press space to additional information.
+
+> git log -p
+
+Display the full diff of each commit. Very detail view of the project. Press space for more information.
+
+> git log -p "insert directory name"
+
+Display full diff of that directory commit.
+
+> git log -oneline --grep="insert string"
+
+Search through the entire repo and return those that contain the string
+
 > pwd
 
 Check current directory in the git
