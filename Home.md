@@ -166,6 +166,22 @@ Commit the file & add a message, skipping the add part command (this command inc
 
 Create a branch from master
 
+> git branch -a
+
+Show all branch regardless of local or remote
+
+> git branch -m "old branch name" "new branch name"
+
+Change branch name
+
+> git branch
+
+Display list of local branches
+
+> git branch -d "insert branch name"
+
+Delete branch
+
 > git checkout "insert branch name"
 
 Switch to another branch
@@ -185,6 +201,10 @@ Revert the file to previous state and push it to the main branch (be careful)
 > git checkout HEAD "insert file name"
 
 Based on the following command above, if decided not to proceed with the file from previous commit
+
+> git checkout -b "insert new branch" "insert existing branch as parents branch"
+
+Create a child branch that would contain all existing commit of the parents branch
 
 > git revert HEAD
 
