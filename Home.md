@@ -375,6 +375,13 @@ Switch off prompting of confirmation each time diff tool is launch
 
 Show that the merge and diff tool are properly configured
 
+***
+
+## Git Branching & Merging Technique
+
+> git remote show origin
+
+Display the url of the remote repository and show the tracking branch information.
 
 ***
 
