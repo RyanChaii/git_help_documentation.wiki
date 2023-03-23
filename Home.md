@@ -162,6 +162,14 @@ Commit the file & add a message, skipping the add part command (this command inc
 
 ## Git branching
 
+_**Why create branch?**_
+
+1. Enable parallel development
+2. Keep master branch safe from questionable code
+3. Branch are usually created to develop a new feature or bug fixing
+4. Unstable code is never committed to main or production code base
+5. New branch get it's own working directory index or staging area and commit history.
+
 > git branch "insert branch name"
 
 Create a branch from master
@@ -374,22 +382,6 @@ Switch off prompting of confirmation each time diff tool is launch
 > git config --global --list
 
 Show that the merge and diff tool are properly configured
-
-***
-
-## Git Branching & Merging Technique
-
-_**Why create branch?**_
-
-1. Enable parallel development
-2. Keep master branch safe from questionable code
-3. Branch are usually created to develop a new feature or bug fixing
-4. Unstable code is never committed to main or production code base
-5. New branch get it's own working directory index or staging area and commit history.
-
-> git 
-
-Explain
 
 ***
 
