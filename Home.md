@@ -379,9 +379,17 @@ Show that the merge and diff tool are properly configured
 
 ## Git Branching & Merging Technique
 
-> git remote show origin
+_**Why create branch?**_
 
-Display the url of the remote repository and show the tracking branch information.
+1. Enable parallel development
+2. Keep master branch safe from questionable code
+3. Branch are usually created to develop a new feature or bug fixing
+4. Unstable code is never committed to main or production code base
+5. New branch get it's own working directory index or staging area and commit history.
+
+> git 
+
+Explain
 
 ***
 
