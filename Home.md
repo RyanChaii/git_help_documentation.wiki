@@ -281,6 +281,16 @@ _**Git merge No fast-forward**_
 
 Merge branch without fast forward. Git will open default text editor. 
 
+_**Git 3-way merge**_
+
+1. It is use when there is not a linear path from the source branch to the master branch
+2. E.g. Few branch before master, there's a few feature branch.
+3. Uses dedicated commit to tie together two histories.
+
+> git merge *insert branch name* -m "insert comment"
+
+Git will automatically use 3 way merge
+
 ***
 
 ## Pulling & Pushing into git
