@@ -291,6 +291,21 @@ _**Git 3-way merge**_
 
 Git will automatically use 3 way merge
 
+_**Git merge conflict**_
+
+1. Happens when two branches you are trying to merge both change the same part of the same file. Git are not able to figure which file to use.
+2. Git will stop the merge commit and you will have to resolve the conflicts manually.
+3. Will only occur in the event of a three way merge.
+4. Perform merge as usual, git will prompt merge conflict. Edit the merge conflict file.
+
+> git mergetool
+
+Open up an editor to resolve conflict issue.
+
+> git config --global mergetool.keepbackup false
+
+After resolving the merge conflict, git will auto generate a backup file. This command will disable the auto generation of this back up file. Helps to avoid creation of unnecessary backup files during generation of merge commit.
+
 ***
 
 ## Pulling & Pushing into git
