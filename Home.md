@@ -162,13 +162,15 @@ Commit the file & add a message, skipping the add part command (this command inc
 
 ## Git branching
 
-_**Why create branch?**_
+_**Why create & what is branch?**_
 
 1. Enable parallel development
 2. Keep master branch safe from questionable code
 3. Branch are usually created to develop a new feature or bug fixing
 4. Unstable code is never committed to main or production code base
 5. New branch get it's own working directory index or staging area and commit history.
+6. Branches are just pointer to commits
+7. Branch are not container for commits
 
 > git branch "insert branch name"
 
@@ -189,6 +191,10 @@ Display list of local branches
 > git branch -d "insert branch name"
 
 Delete branch
+
+> git branch -D "insert branch name"
+
+Delete not fully merged branch
 
 > git checkout "insert branch name"
 
@@ -253,6 +259,27 @@ Remove untracked file and directory by force. Force is usually set to true by de
 > git clean -xf
 
 Remove untracked file and files that git usually ignore as mentioned by git ignore file. Force is usually set to true by default.
+
+***
+
+## Git Merge
+
+_**Git merge fast-forward**_
+
+1. Fast forward merge can only happen if there are no changes in the target branch before doing the merge.
+2. Branching off is mot preserved in the commit history.
+
+> git merge *insert branch name*
+
+This will merge branch into master. It will display the commit id, types of merge, file modified & how many files are affected.
+
+_**Git merge No fast-forward**_
+
+1. Branching is preserved even after delete
+
+> git merge *insert branch name* --no-ff
+
+Merge branch without fast forward. Git will open default text editor. 
 
 ***
 
