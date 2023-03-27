@@ -306,6 +306,24 @@ Open up an editor to resolve conflict issue.
 
 After resolving the merge conflict, git will auto generate a backup file. This command will disable the auto generation of this back up file. Helps to avoid creation of unnecessary backup files during generation of merge commit.
 
+_**Cherry pick technique & why is it use**_
+
+1. Team collaboration
+
+Cherry picking commits from another developer's work to patch in a code module
+
+2. Undoing changes & restoration of stale commits
+
+Cherry picking lost commits and infusing life into stale branches
+
+3. Bug fixes
+
+Cherry picking bug fixes to proves quick fixes
+
+> git cherry-pick "insert branch id"
+
+Merge 2 different branch together.
+
 ***
 
 ## Pulling & Pushing into git
