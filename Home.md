@@ -480,3 +480,29 @@ No edit allow making amendment without changing its commit message. E.g. you wan
 > git commit --amend
 
 Perform similarly to command on top. However, this time, commit message are allowed to be modify.
+
+_**What is git rebase & why is it use**_
+
+1. Rebasing is the process of moving a branch to a new base commit.
+2. E.g. [Master] C0 C1 C2 C3, at C2 its expanded to [Feature] f0, f1. Rebasing is just changing the base of feature branch from e.g. c2 to c3 instead.
+3. Git process this by creating new commit and applying them to specify base.
+
+> git rebase *insert base id* (can use master for latest branch)
+
+This command should be generally use on a feature branch in order to change the base.
+
+_**git rebase conflict**_
+
+1. Use merge tool to resolve the conflict
+
+> git rebase --continue
+
+After resolving the conflict, use this command to continue
+
+> git rebase --skip
+
+For skipping this patch
+
+> git rebase --abort
+
+Checkout to original branch and stop rebasing
