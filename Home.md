@@ -475,7 +475,7 @@ Add new remote repository name and insert URL
 
 > git commit --amend --no-edit
 
-No edit allow making amendment without changing its commit message. E.g. you want to add files to a repo and keeps the same commit message. No new commit ID will be created since it is not push yet.
+No edit allow making amendment without changing its commit message. E.g. you want to add files to a repo and keeps the same commit message. No new commit ID will be created since it is not push yet. NEVER AMMEND COMMIT WHEN IT HAS BEEN PUSH TO GIT REPOSITORY.
 
 > git commit --amend
 
