@@ -468,3 +468,15 @@ Remove the remote repository
 > git remote add "insert new repo e.g. neworigin"  "insert url"
 
 Add new remote repository name and insert URL
+
+***
+
+## Commit history rewriting in Git
+
+> git commit --amend --no-edit
+
+No edit allow making amendment without changing its commit message. E.g. you want to add files to a repo and keeps the same commit message. No new commit ID will be created since it is not push yet.
+
+> git commit --amend
+
+Perform similarly to command on top. However, this time, commit message are allowed to be modify.
