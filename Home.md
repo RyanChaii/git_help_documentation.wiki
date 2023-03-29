@@ -506,3 +506,7 @@ For skipping this patch
 > git rebase --abort
 
 Checkout to original branch and stop rebasing
+
+_**What is origin/master?**_
+
+1. The local copy of the remote repository 
