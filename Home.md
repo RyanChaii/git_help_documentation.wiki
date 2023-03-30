@@ -510,3 +510,13 @@ Checkout to original branch and stop rebasing
 _**What is origin/master?**_
 
 1. The local copy of the remote repository 
+
+_**What is git fetch?**_
+
+1. Synchronize origin master with what that is on the remote repository
+
+2. It is possible to have more than 1 remote repository
+
+> git fetch origin master
+
+Perform synchronizing of origin master & remote repository
